@@ -77,6 +77,7 @@ access control.
                                       EC2 APIs to describe instances and
                                       volumes, create EBS snapshots, and
                                       apply snapshot tags.
+                                      
   -----------------------------------------------------------------------
 
 ## Architecture
