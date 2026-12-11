@@ -167,9 +167,10 @@ terraform-aws-infrastructure/
   `output.tf`                         Exposes outputs such as ALB DNS,
                                       VPC ID, EC2 IDs, and RDS endpoint.
 
-  `.gitignore`                        Excludes Terraform working files,
-                                      state files, and sensitive files
+   `.gitignore`                       Excludes Terraform working files, 
+                                      state files, and sensitive files 
                                       from Git.
+
   -----------------------------------------------------------------------
 
 ## Prerequisites
@@ -377,6 +378,7 @@ again.
 
   `terraform destroy`                 Destroys resources managed by the
                                       configuration.
+
   -----------------------------------------------------------------------
 
 When the environment is no longer required, review the resources and
