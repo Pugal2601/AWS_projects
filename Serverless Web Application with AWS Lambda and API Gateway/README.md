@@ -1,4 +1,4 @@
-# Secure Serverless File Management Application on AWS
+# Serverless Web Application with AWS Lambda and API Gateway
 
 ## Project Overview
 
@@ -104,6 +104,9 @@ application without maintaining application servers.
   -----------------------------------------------------------------------
 
 ## Architecture
+
+<img width="1400" height="933" alt="serverless web app using aws lambda and api gateway" src="https://github.com/user-attachments/assets/6ac94d99-8c5d-4363-8aac-06cc0caa8443" />
+
 
 ``` text
                          User / Browser
