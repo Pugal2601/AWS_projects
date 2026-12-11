@@ -105,6 +105,9 @@ The application was published through the custom domain
 
 ## Architecture
 
+<img width="1101" height="581" alt="wordpress-2" src="https://github.com/user-attachments/assets/9db26854-d85f-4e6a-8c4f-4bf5e6b21cce" />
+
+
 ``` text
                          End Users
                              |
