@@ -103,6 +103,7 @@ database storage, and centralized logging.
                                       and the database, including
                                       restricting MySQL access to the ECS
                                       application security group.
+
   -----------------------------------------------------------------------
 
 ## Architecture
