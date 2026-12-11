@@ -115,6 +115,7 @@ network controls to support a resilient web application.
   **AWS Security Groups**             Restrict traffic between the ALB,
                                       EC2 application tier, and RDS
                                       database tier.
+                                      
   -----------------------------------------------------------------------
 
 ## Architecture
