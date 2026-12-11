@@ -119,6 +119,7 @@ scope.
                                       traffic, including allowing MySQL
                                       access only from the application
                                       security group in each Region.
+                                      
   -----------------------------------------------------------------------
 
 ## Multi-Region Architecture
