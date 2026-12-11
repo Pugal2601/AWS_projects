@@ -32,6 +32,9 @@ Managing logs across distributed servers becomes complex as infrastructure scale
 
 ## 🏗️ Architecture
 
+<img width="1358" height="909" alt="Centralized logging system" src="https://github.com/user-attachments/assets/87bc8f96-d03b-4acb-8caf-50059589ca37" />
+
+
 ```
 +-------------------+      +-------------------+
 |   Web Server      |      |   App Server      |
