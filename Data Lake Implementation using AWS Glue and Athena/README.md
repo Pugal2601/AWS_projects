@@ -1,4 +1,4 @@
-# Project 4: Data Lake Implementation Using AWS Glue and Athena
+# Data Lake Implementation Using AWS Glue and Athena
 
 ## Project Overview
 
