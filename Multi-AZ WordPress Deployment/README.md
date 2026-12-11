@@ -1,4 +1,4 @@
-# Project 16: AWS Multi-AZ High-Availability WordPress Deployment
+# AWS Multi-AZ High-Availability WordPress Deployment
 
 ## Project Overview
 
