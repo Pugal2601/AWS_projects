@@ -106,6 +106,9 @@ is therefore not represented as an implemented component in this README.
 
 ## Architecture
 
+<img width="2238" height="1080" alt="secure filesharing" src="https://github.com/user-attachments/assets/d0c02958-4be2-4cab-b0de-6cb266444fe5" />
+
+
 ``` text
                          User / Browser
                                |
