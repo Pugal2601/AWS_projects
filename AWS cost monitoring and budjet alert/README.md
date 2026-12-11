@@ -66,6 +66,8 @@ recipients through SES.
 
 ### Primary event-driven workflow
 
+<img width="620" height="322" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/3ce187ed-6f43-408c-81f3-112c3a67e044" />
+
 ``` text
                  Monthly AWS spending
                           |
