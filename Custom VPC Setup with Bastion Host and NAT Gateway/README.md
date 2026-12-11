@@ -1,4 +1,4 @@
-# Project 17: Custom VPC Setup with Bastion Host and NAT Gateway
+# Custom VPC Setup with Bastion Host and NAT Gateway
 
 ## Project Overview
 
