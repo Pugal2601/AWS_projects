@@ -115,6 +115,7 @@ network controls to support a resilient web application.
   **AWS Security Groups**             Restrict traffic between the ALB,
                                       EC2 application tier, and RDS
                                       database tier.
+                                      
   -----------------------------------------------------------------------
 
 ## Architecture
@@ -244,6 +245,7 @@ its RDS and S3 connectivity status.
                                                   only the application
                                                   tier can connect to the
                                                   database.
+
   -----------------------------------------------------------------------
 
 Additional security controls:
