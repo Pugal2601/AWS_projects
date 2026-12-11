@@ -2,17 +2,6 @@
 
 An event-driven, cloud-native observability and log archival platform built on AWS. This system aggregates operational logs from distributed compute instances into a unified telemetry pipeline—enabling real-time querying, live dashboarding, and automated serverless archival without manual server access.
 
-## 📋 Table of Contents
-
-* [Project Overview & Business Value](#project-overview--business-value)
-* [How It Works (End-to-End Workflow)](#how-it-works-end-to-end-workflow)
-* [System Architecture](#system-architecture)
-* [Methodologies & Architectural Decisions (The "Why")](#methodologies--architectural-decisions-the-why)
-* [AWS Services & Tech Stack](#aws-services--tech-stack)
-* [Log Data Schema & Partitioning Strategy](#log-data-schema--partitioning-strategy)
-* [Alternative Methodologies](#alternative-methodologies)
-* [Future Enhancements](#future-enhancements)
-
 ---
 
 ## 🎯 Project Overview & Business Value
