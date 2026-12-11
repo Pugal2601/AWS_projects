@@ -94,9 +94,13 @@ notifications, without requiring dedicated image-processing servers.
   **Boto3**                           Allows the Python analyzer Lambda
                                       to call Amazon Rekognition and
                                       interact with AWS services.
+
   -----------------------------------------------------------------------
 
 ## Architecture
+
+<img width="1086" height="620" alt="workflow" src="https://github.com/user-attachments/assets/b54c3e0f-e26a-4fb7-9b2c-4cbfe3005899" />
+
 
 ``` text
                      User uploads an image
