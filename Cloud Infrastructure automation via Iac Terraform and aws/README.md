@@ -378,6 +378,7 @@ again.
 
   `terraform destroy`                 Destroys resources managed by the
                                       configuration.
+
   -----------------------------------------------------------------------
 
 When the environment is no longer required, review the resources and
