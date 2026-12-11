@@ -245,6 +245,7 @@ its RDS and S3 connectivity status.
                                                   only the application
                                                   tier can connect to the
                                                   database.
+
   -----------------------------------------------------------------------
 
 Additional security controls:
