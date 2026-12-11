@@ -68,7 +68,8 @@ protect private resources.
 
 ## Network Architecture
 
-`<AsyncImage query="AWS VPC public private subnet bastion host NAT gateway internet gateway architecture diagram" aspectRatio="16:9" width="100%" />`{=html}
+<img width="678" height="452" alt="Bastion-host" src="https://github.com/user-attachments/assets/e14da894-3f26-434e-a97a-ee3efc208c9f" />
+
 
 ``` text
                          Administrator
