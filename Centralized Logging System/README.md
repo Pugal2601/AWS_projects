@@ -48,6 +48,10 @@ The system operates across four continuous, automated stages:
 ## 🏗️ System Architecture
 
 ```
+<img width="1358" height="909" alt="Centralized logging system" src="https://github.com/user-attachments/assets/1b60f63e-9366-417c-b4e3-1f8ea2093c71" />
+
+```
+```
 +-------------------+      +-------------------+
 |   Web Server      |      |   App Server      |
 |  (EC2 - Nginx)    |      |  (EC2 - Flask)    |
